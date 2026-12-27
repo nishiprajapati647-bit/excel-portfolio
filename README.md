@@ -25,3 +25,42 @@ My goal is to build a career in Data Analytics and continuously grow as a profes
 
 - SQL
 - Power BI
+
+## 📊 Excel Projects Portfolio
+
+This repository contains my Microsoft Excel projects, demonstrating my skills in data cleaning, data analysis, reporting, and dashboard creation.
+
+### Projects
+
+**1. Customer Data Management**
+- Managed customer records.
+- Analyzed city-wise sales.
+- Created pivot tables and charts.
+- Used filters and slicers.
+
+**2. Sales Report**
+- Analyzed sales performance.
+- Created summary reports.
+- Used Excel formulas and charts.
+
+**3. Data Cleaning**
+- Cleaned and organized raw datasets.
+- Handled duplicate and inconsistent data.
+- Improved data quality.
+
+**4. Product Sales Analysis**
+- Analyzed product-wise revenue and profit.
+- Compared regional and category performance.
+- Created interactive analysis dashboards.
+
+### Tools & Technologies
+- Microsoft Excel
+- Data Cleaning
+- Pivot Tables
+- Excel Formulas
+- Data Visualization
+- Dashboard Creation
+
+---
+
+*Thank you for visiting my portfolio!*
