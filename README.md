@@ -64,3 +64,12 @@ This repository contains my Microsoft Excel projects, demonstrating my skills in
 ---
 
 *Thank you for visiting my portfolio!*
+
+## 📁 Project Files
+
+| Project | File |
+|---|---|
+| Customer Data Management | [View Project](Project_1_Customer_Data_Management.xlsx) |
+| Sales Report | [View Project](Project_2_Sales_Report.xlsx) |
+| Data Cleaning | [View Project](Project_3_Data_Cleaning.xlsx) |
+| Product Sales Analysis | [View Project](Project_4_Product_Sales_Analysis.xlsx) |
