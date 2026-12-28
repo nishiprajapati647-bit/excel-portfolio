@@ -73,3 +73,6 @@ This repository contains my Microsoft Excel projects, demonstrating my skills in
 | Sales Report | [View Project](Project_2_Sales_Report.xlsx) |
 | Data Cleaning | [View Project](Project_3_Data_Cleaning.xlsx) |
 | Product Sales Analysis | [View Project](Project_4_Product_Sales_Analysis.xlsx) |
+
+### Dashboard Preview
+![Project 4 Dashboard](Project_4_Dashboard.png)
